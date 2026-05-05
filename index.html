@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kundana Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+:root {
+  --primary: #6ee7b7;   /* light green */
+  --secondary: #34d399;
+  --light: #ecfdf5;
+  --dark: #065f46;
+}
+
+/* 🌿 LIGHT GRADIENT ANIMATION */
+@keyframes flowGradient {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 0% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+body {
+  line-height: 1.6;
+  background: linear-gradient(180deg, #ecfdf5, #bbf7d0, #dcfce7);
+  background-size: 100% 300%;
+  animation: flowGradient 10s ease infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* SECTION CENTER */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* NAVBAR */
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #bbf7d0;
+  color: #065f46;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #065f46;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: linear-gradient(180deg, #dcfce7, #bbf7d0, #ecfdf5);
+  background-size: 100% 300%;
+  animation: flowGradient 12s ease infinite;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #065f46;
+}
+
+.hero span {
+  color: #10b981;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #34d399;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* SKILLS */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card {
+  padding: 15px 25px;
+  background: white;
+  color: #065f46;
+  border-radius: 8px;
+  border: 1px solid #bbf7d0;
+}
+
+/* PROJECTS */
+.projects-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  border: 1px solid #bbf7d0;
+}
+
+/* CERTIFICATIONS */
+.cert-list {
+  list-style: none;
+  text-align: center;
+  line-height: 2;
+}
+
+/* CODING */
+.coding-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.coding-card {
+  padding: 15px 25px;
+  background: #6ee7b7;
+  color: #065f46;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+  background: #bbf7d0;
+  color: #065f46;
+  text-align: center;
+  padding: 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav id="navbar">
+  <h2>KUNDANA</h2>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#coding">Coding</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home" class="hero">
+  <div>
+    <h1>Narayana <span>Kundana</span></h1>
+    <p>Bhimavaram, Andhra Pradesh - 534201</p>
+    <p>📞 9391489344 | 📧 kundananarayana1234@gmail.com</p>
+    <a href="#projects" class="btn">View Projects</a>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <h2>Skills</h2>
+  <div class="cards">
+    <div class="card">C</div>
+    <div class="card">Java</div>
+    <div class="card">Python</div>
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">Time Management</div>
+    <div class="card">Team Work</div>
+    <div class="card">VS Code</div>
+  </div>
+</section>
+
+<section id="education" class="section">
+  <h2>Education</h2>
+  <p><b>Shri Vishnu Engineering College for Women</b></p>
+  <p>B.Tech – Computer Science and Engineering</p>
+  <p>CGPA: 9.10/10</p>
+  <p>Bhimavaram, Andhra Pradesh</p>
+</section>
+
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>Guess The Number Game</h3>
+      <p>Responsive game with random number generation and feedback.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+    <div class="project-card">
+      <h3>To Do Alarm</h3>
+      <p>Task scheduler with automatic alerts.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+  </div>
+</section>
+
+<section id="certifications" class="section">
+  <h2>Certifications</h2>
+  <ul class="cert-list">
+    <li>Simplilearn – C Programming</li>
+    <li>Great Learning – C Programming</li>
+    <li>NISM – Participation Certificate</li>
+    <li>Infosys Springboard – Basics of Python</li>
+    <li>IEEE CIS SVECW – Coding Contest</li>
+    <li>Ideathon – Smart Saline Monitoring System</li>
+    <li>NPTEL – Programming in Java</li>
+  </ul>
+</section>
+
+<section id="coding" class="section">
+  <h2>Coding Profiles</h2>
+  <div class="coding-grid">
+    <a href="#" class="coding-card">LeetCode</a>
+    <a href="#" class="coding-card">HackerRank</a>
+    <a href="#" class="coding-card">CodeChef</a>
+    <a href="#" class="coding-card">Codeforces</a>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>📧 kundananarayana1234@gmail.com</p>
+  <p>📞 9391489344</p>
+</section>
+
+<footer>
+  <p>© 2026 Kundana</p>
+</footer>
+
+</body>
+</html>
